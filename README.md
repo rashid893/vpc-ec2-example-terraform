@@ -30,6 +30,10 @@ terraform-project/
 3. Apply changes:
    ```bash
    terraform apply -auto-approve
+
+4. Delete changes:
+   ```bash
+   terraform destroy -auto-approve
    ```
 
 ## 🔧 Customization
